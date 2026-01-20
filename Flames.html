@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FLAMES Game</title>
+</head>
+<style>
+body
+{
+    display: flex;
+    justify-content:center;
+    min-height: 100vh;
+background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjbzHv0FjIKUcxHiiT4G8kSIbImDALPLhO0w&s)
+}
+
+.container
+{
+    margin: 50px;
+    width: 420px;
+    height: 500px;
+    padding: 100px;
+    border-radius: 10px;
+   background-image: url(data:image/jpeg;base64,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);
+   color: rgb(235, 32, 66) ;
+}
+#name1
+{
+    height: 40px;
+    width: 420px;
+        border-radius: 10px;
+        border-color: rgb(235, 32, 66);
+        color: rgb(235, 32, 66);
+font-size: large;
+}
+#name2
+{
+    height: 40px;
+    width: 420px;
+        border-radius: 10px;
+        border-color: rgb(235, 32, 66);
+        color: rgb(235, 32, 66);
+font-size: large;
+}
+#btn
+{
+    height: 40px;
+    width: 420px;
+        border-radius: 10px;
+        background-color: rgb(235, 32, 66);
+        color: pink;
+font-size: large; 
+}
+#btn:hover{
+    background-color:pink;
+        color:  rgb(235, 32, 66);
+}
+#clr
+{
+    height: 40px;
+    width: 420px;
+        border-radius: 10px;
+        background-color: rgb(235, 32, 66);
+        color: pink;
+font-size: large; 
+}
+#clr:hover{
+    background-color:pink;
+        color:  rgb(235, 32, 66);
+}
+
+</style>
+<body>
+
+<div class="container">
+    <center>
+    <h1>❤️ FLAMES Game ❤️</h1>
+    <br><br>
+
+    <input type="text" id="name1" placeholder="Enter First Name">
+    <br><br>
+    <input type="text" id="name2" placeholder="Enter Second Name">
+    <br><br>
+    <button id="btn" onclick="calculateFlames()" >Check Relationship</button>
+    <br><br>
+        <button id="clr" onclick="Clear()">Clear</button>
+
+    <h2 id="result"></h2>
+    </center>
+</div>
+
+<script>
+   
+    function calculateFlames() {
+    let name1 = document.getElementById("name1").value.toLowerCase().replace(/\s/g, "");
+    let name2 = document.getElementById("name2").value.toLowerCase().replace(/\s/g, "");
+
+    if (name1 === "" || name2 === "") {
+        alert("Please enter both names");
+        return;
+    }
+
+    // Remove common letters
+    let arr1 = name1.split("");
+    let arr2 = name2.split("");
+
+    for (let i = 0; i < arr1.length; i++) {
+        for (let j = 0; j < arr2.length; j++) {
+            if (arr1[i] === arr2[j]) {
+                arr1.splice(i, 1);
+                arr2.splice(j, 1);
+                i--;
+                break;
+            }
+        }
+    }
+
+    let count = arr1.length + arr2.length;
+
+    let flames = ["FRIENDS= Life is very beautifull with true friends like you", "LOVE=Love & Love & Love more", "AFFECTION=Affection is when you see his/her smile, your heart is smiles back cutely", "MARRIAGE = Marriage is falling in love many times with the same person", "ENEMY= Dear enemy, Thank you for making me stronger", "SIBLINGS=Siblings share childhood memories & lifetime love"];
+
+    let index = (count % flames.length) - 1;
+
+    if (index<0)
+     {
+        index = flames.length - 1;
+    }
+
+    let result = flames[index];
+
+    document.getElementById("result").innerHTML =
+        "Relationship between <b>" + name1.toUpperCase() + "</b> and <b>" + name2.toUpperCase() +
+        "</b> is: <br><br> ❤️ " + result + " ❤️";
+}
+function Clear()
+{
+    document.getElementById("name1").value = "";
+    document.getElementById("name2").value = "";
+        document.getElementById("result").textContent = "";
+} 
+</script>
+</body>
+</html>
